@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registrasi Seminar</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #fff;
+        padding: 30px;
+    }
+
+    .form-container {
+        width: 600px;
+        margin: auto;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 20px 30px;
+    }
+
+    .form-header {
+        background: #f3f3f3;
+        padding: 10px 15px;
+        font-weight: bold;
+        border-radius: 4px;
+        margin-bottom: 25px;
+        border: 1px solid #ddd;
+    }
+
+    label {
+        width: 150px;
+        display: inline-block;
+        margin-bottom: 12px;
+        font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select {
+        width: 260px;
+        padding: 7px;
+        border: 1px solid #aaa;
+        border-radius: 3px;
+    }
+
+    input[type="radio"] {
+        margin-left: 5px;
+        margin-right: 3px;
+    }
+
+    .radio-label {
+        margin-right: 20px;
+    }
+
+    .btn-submit {
+        margin-top: 15px;
+        width: 120px;
+        padding: 8px;
+        background: #ccc;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+    }
+
+    .btn-submit:hover {
+        background: #b5b5b5;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="form-container">
+    <div class="form-header">Registrasi Seminar / Workshop</div>
+
+    <form>
+
+        <label>Nama Lengkap</label>
+        <input type="text"><br>
+
+        <label>Tempat Lahir</label>
+        <input type="text"><br>
+
+        <label>Tanggal Lahir</label>
+        <input type="date" value="2016-05-12"><br>
+
+        <label>Gender</label>
+        <label class="radio-label">
+            <input type="radio" name="gender"> Laki-Laki
+        </label>
+        <label>
+            <input type="radio" name="gender"> Perempuan
+        </label>
+        <br><br>
+
+        <label>Email</label>
+        <input type="email"><br>
+
+        <label>Status Peserta</label>
+        <select>
+            <option>Select</option>
+            <option>Pelajar</option>
+            <option>Mahasiswa</option>
+            <option>Umum</option>
+        </select>
+        <br>
+
+        <button type="submit" class="btn-submit">Daftar</button>
+
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eSeminar.com</title>
+
+<!-- BOOTSTRAP 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- ICONS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+    body {
+        background: #fff;
+        font-family: "Segoe UI", sans-serif;
+    }
+    header {
+        border-bottom: 1px solid #ddd;
+    }
+    .brand-logo {
+        width: 60px;
+        height: 60px;
+        border-radius: 6px;
+        background: #2f80ed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        font-weight: bold;
+        font-size: 20px;
+    }
+    /* Kotak konten */
+    .content-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+    .content-img:hover {
+        transform: scale(1.03);
+    }
+    /* Slider label */
+    .slider-label {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        background: rgba(0,0,0,0.6);
+        padding: 10px 20px;
+        color: white;
+        border-radius: 4px;
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="p-3 d-flex justify-content-between align-items-center">
+    <div class="brand-logo">eS</div>
+    <div>
+        <i class="bi bi-facebook fs-4 me-3"></i>
+        <i class="bi bi-instagram fs-4"></i>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light border-bottom">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold" href="#">eSem.com</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="#">Seminar</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Workshop</a></li>
+            </ul>
+
+            <form class="d-flex me-3" role="search">
+                <input class="form-control" type="search" placeholder="Search...">
+            </form>
+
+            <a class="btn btn-primary" href="#">Registrasi / Login</a>
+        </div>
+    </div>
+</nav>
+
+<!-- SLIDER OTOMATIS -->
+<div id="mainSlider" class="carousel slide carousel-fade mt-3 container" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="https://picsum.photos/1200/400?random=1" class="d-block w-100 rounded">
+            <div class="slider-label">Image Slider 1</div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://picsum.photos/1200/400?random=2" class="d-block w-100 rounded">
+            <div class="slider-label">Image Slider 2</div>
+        </div>
+
+        <div class="carousel-item">
+            <img src="https://picsum.photos/1200/400?random=3" class="d-block w-100 rounded">
+            <div class="slider-label">Image Slider 3</div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#mainSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- 3 KOTAK KONTEN -->
+<div class="container mt-5">
+    <div class="row text-center">
+
+        <div class="col-md-4 mb-4">
+            <img src="asset/catmeme2.jpeg" class="content-img">
+            <p class="mt-3 text-muted">
+                Informasi seminar terbaru yang dapat membantu meningkatkan skill profesional
+                di berbagai bidang industri.
+            </p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <img src="asset/catmeme1.jpeg" class="content-img">
+            <p class="mt-3 text-muted">
+                Pelatihan workshop bersertifikat dengan pemateri ahli yang memberikan pengalaman langsung.
+            </p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <img src="asset/catmeme.jpeg" class="content-img">
+            <p class="mt-3 text-muted">
+                Dapatkan informasi event, webinar, dan kursus online secara lengkap dan mudah diakses.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<!-- BOOTSTRAP JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

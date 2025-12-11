@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Peserta Seminar</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* TOP NAV */
+    .top-nav {
+        background: #eaeaea;
+        padding: 10px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .top-nav i {
+        font-size: 20px;
+    }
+
+    .breadcrumbs {
+        padding: 10px 20px;
+        background: #f5f5f5;
+        font-size: 14px;
+        color: #444;
+    }
+
+    /* FILTER BOX */
+    .filter-box {
+        background: white;
+        padding: 20px;
+        margin: 20px;
+        border-radius: 6px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .filter-title {
+        font-size: 20px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+
+    .filter-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        align-items: center;
+    }
+
+    label {
+        font-size: 14px;
+        display: block;
+        margin-bottom: 5px;
+        color: #333;
+    }
+
+    input[type=date], select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #aaa;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+    /* SEARCH + TABLE */
+    .table-section {
+        background: white;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    .search-wrapper {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+    }
+
+    .search-wrapper input {
+        width: 250px;
+        padding: 8px;
+        font-size: 14px;
+        border-radius: 4px;
+        border: 1px solid #aaa;
+    }
+
+    .download-btn {
+        padding: 8px 15px;
+        background: #ddd;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+    }
+
+    table th, table td {
+        border: 1px solid #ccc;
+        padding: 8px;
+        text-align: center;
+    }
+
+    table th {
+        background: #dcdcdc;
+        font-weight: bold;
+    }
+
+    .action i {
+        cursor: pointer;
+        margin: 0 5px;
+        font-size: 18px;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Top Nav -->
+<div class="top-nav">
+    <i class="fa fa-home"></i> 
+    Kegiatan  
+    <i class="fa fa-angle-right"></i>
+    Peserta
+</div>
+
+<!-- Breadcrumbs -->
+<div class="breadcrumbs">
+    Kegiatan > Peserta Kegiatan Seminar Rembulan | September 2017
+</div>
+
+<!-- Filter Box -->
+<div class="filter-box">
+    <div class="filter-title">Filters</div>
+
+    <div class="filter-grid">
+        <div>
+            <label>Dari Tanggal</label>
+            <input type="date" value="2016-12-29">
+        </div>
+        <div>
+            <label>Sampai Tanggal</label>
+            <input type="date" value="2017-03-29">
+        </div>
+
+        <div>
+            <label>Kategori Peserta</label>
+            <select>
+                <option>Mahasiswa</option>
+                <option>Umum</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Status Peserta</label>
+            <select>
+                <option>Booking</option>
+                <option>Hadir</option>
+            </select>
+        </div>
+    </div>
+</div>
+
+<!-- Table Section -->
+<div class="table-section">
+    <div class="search-wrapper">
+        <input type="text" placeholder="Search">
+        <div class="download-btn"><i class="fa fa-download"></i> Download</div>
+    </div>
+
+    <table>
+        <tr>
+            <th>#</th>
+            <th>Nomor</th>
+            <th>Nama Lengkap</th>
+            <th>Tempat Lahir</th>
+            <th>Tanggal Lahir</th>
+            <th>Gender</th>
+            <th>Email</th>
+            <th>Kategori</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>S001</td>
+            <td>Budi Anto</td>
+            <td>Depok</td>
+            <td>2000-10-01</td>
+            <td>Laki-Laki</td>
+            <td>budianto20@gmail.com</td>
+            <td>Mahasiswa</td>
+            <td>Booking</td>
+            <td class="action">
+                <i class="fa fa-eye"></i>
+                <i class="fa fa-edit"></i>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
